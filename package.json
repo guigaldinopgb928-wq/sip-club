@@ -1,0 +1,24 @@
+{
+  "name": "sip-club",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cardápio interativo de milk-shakes com personalização e sacola local.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource/anton": "^5.3.1",
+    "@playwright/test": "^1.66.1",
+    "vite": "^7.3.8"
+  }
+}
